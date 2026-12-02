@@ -1,0 +1,2 @@
+# Optional WebSocket gateway and demo client.
+websockets==15.0.1

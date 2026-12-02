@@ -1,0 +1,6 @@
+# Optional local Qwen3-VL Agent dependencies.
+# Install a PyTorch build matching the recipient's CPU/CUDA setup first if needed.
+torch==2.7.0
+torchvision==0.22.0
+transformers==4.57.1
+accelerate==1.11.0
